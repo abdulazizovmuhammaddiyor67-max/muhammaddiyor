@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="6 mashq"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 09:26:57 "/>
+        <attribute name="created" value="dXNlcjtXSU4tNFRNRFYzUE45Q0M7MjAyNi0xMi0xNTsiMDk6MDI6MDQgIjsyNjg2"/>
+        <attribute name="edited" value="dXNlcjtXSU4tNFRNRFYzUE45Q0M7MjAyNi0xMi0xNTsiMDk6MjY6NTcgIjsxOzI4MDg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x1, y1, x2, y2" type="Integer" array="False" size=""/>
+            <input variable="x1"/>
+            <input variable="y1"/>
+            <input variable="x2"/>
+            <input variable="y2"/>
+            <if expression="x1 &gt;=1 and x1 &lt;= 8 and y1 &gt;= 1 and y1 &lt;= 8and x2 &gt;= 1 and  x2 &lt;= 8 and y2 &gt;= 1 and y2 &lt;= 8">
+                <then/>
+                <else>
+                    <output expression="&quot; kordinatorla notogri kiritilgan &quot;" newline="True"/>
+                </else>
+            </if>
+            <if expression="(x1+y1)%2==(x2+y2)%2">
+                <then>
+                    <output expression="&quot; ranglari bir xil &quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot; ranglari turli &quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
